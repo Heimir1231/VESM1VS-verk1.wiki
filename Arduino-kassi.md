@@ -4,7 +4,7 @@
 
 **Vandamál** 
 * Fyrsta vandamálið mitt var að búa til wiki síðu á github.com. til þess að leysa þetta  þurfti ég að breyta verkefninu frá private yfir á public.
-* Næsta Vandamálið var þegar að ég var næstum því búinn að búa til 3d módelið lokaði ég verkefninu og því eyddist dögum seinna. EFtir að það gerðist bjó ég til nýtt verkefni og þá lærði ég að nota adjustabke box til þess að búa til kassa fyrir arduinoið.
+* Næsta Vandamálið var þegar að ég var næstum því búinn að búa til 3d módelið lokaði ég verkefninu og því eyddist dögum seinna. Eftir að það gerðist bjó ég til nýtt verkefni og þá lærði ég að nota adjustabke box til þess að búa til kassa fyrir arduinoið.
 
 **Myndir af mælingum** 
 
