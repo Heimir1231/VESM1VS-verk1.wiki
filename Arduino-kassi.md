@@ -9,4 +9,4 @@
 **Myndir af mælingum** 
 
 <a href="https://www.tinkercad.com/things/jjhratuMIcu-spectacular-crift">Tinkercad teikning 3d modelið</a>
-![](file:///C:/Users/bergh/Desktop/Annotation%202020-09-08%20194709.jpg)
+ 
