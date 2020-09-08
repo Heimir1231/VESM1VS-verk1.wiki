@@ -6,7 +6,12 @@
 * Fyrsta vandamálið mitt var að búa til wiki síðu á github.com. til þess að leysa þetta  þurfti ég að breyta verkefninu frá private yfir á public.
 * Næsta Vandamálið var þegar að ég var næstum því búinn að búa til 3d módelið lokaði ég verkefninu og því eyddist dögum seinna. Eftir að það gerðist bjó ég til nýtt verkefni og þá lærði ég að nota adjustabke box til þess að búa til kassa fyrir arduinoið.
 
+<a href="https://www.tinkercad.com/things/jjhratuMIcu-spectacular-crift">Tinkercad teikning 3d modelið</a>
+
 **Myndir af mælingum** 
 
-<a href="https://www.tinkercad.com/things/jjhratuMIcu-spectacular-crift">Tinkercad teikning 3d modelið</a>
+![image](https://user-images.githubusercontent.com/70374577/92525461-69b52100-f213-11ea-984b-fc6927dd14e5.png)
+![image](https://user-images.githubusercontent.com/70374577/92525526-8b160d00-f213-11ea-8711-39ea8db9b90f.png)
+![image](https://user-images.githubusercontent.com/70374577/92525639-bbf64200-f213-11ea-9172-2000440632c6.png)
+
  
