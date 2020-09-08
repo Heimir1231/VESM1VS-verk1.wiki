@@ -7,3 +7,6 @@
 * Næsta Vandamálið var þegar að ég var næstum því búinn að búa til 3d módelið lokaði ég verkefninu og því eyddist dögum seinna. EFtir að það gerðist bjó ég til nýtt verkefni og þá lærði ég að nota adjustabke box til þess að búa til kassa fyrir arduinoið.
 
 **Myndir af mælingum** 
+
+<a href="https://www.tinkercad.com/things/jjhratuMIcu-spectacular-crift">Tinkercad teikning 3d modelið</a>
+![](file:///C:/Users/bergh/Desktop/Annotation%202020-09-08%20194709.jpg)
