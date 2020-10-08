@@ -15,5 +15,7 @@
 ![image](https://user-images.githubusercontent.com/70374577/92525639-bbf64200-f213-11ea-9172-2000440632c6.png)
 
 **Myndir eftir Prentun**
+
 ![20201002_115216](https://user-images.githubusercontent.com/70374577/95473615-cf600e80-0973-11eb-9bfb-6f997db03659.jpg)
+
 ![20201002_115247](https://user-images.githubusercontent.com/70374577/95473628-d25aff00-0973-11eb-83eb-61937108c9c2.jpg)
